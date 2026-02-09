@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chakam</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="dashboard">
+        <h1>Chakam 😎🖼</h1>
+        <div class="card-container">
+            <!-- User Card -->
+            <div class="card user-card">
+                <h2>Random User</h2>
+                <div id="user-loading" class="Loading">Loading...</div>
+                <div id="user-content" class="hidden">
+                    <img id="user-avatar" src="" alt="User Avatar" class="avatar" />
+                    <h3 id="user-name"></h3>
+                    <p id="user-email"></p>
+                    <p id="user-location"></p>
+                    <p id="user-phone"></p>
+                </div>
+            </div>
+
+            <!-- Weather Card -->
+             <div class="card weather-card">
+                <h2>City Weather</h2>
+                <div id="weather-loading" class="loading">Loading weather...</div>
+                <div id="weather-content" class="hidden">
+                    <img src="" alt="" id="weather-icon" class="weather-icon" />
+                    <h3 id="weather-city"></h3>
+                    <p id="weather-temp"></p>
+                    <p id="weather-description"></p>
+                    <p id="weather-humidity"></p>
+                    <p id="weather-wind"></p>
+                </div>
+             </div>
+        </div>
+        <button id="refresh-btn" class="refresh-btn">Change User</button>
+    </div>
+
+    <script src="js/userService.js"></script>
+    <script src="js/weatherService.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
